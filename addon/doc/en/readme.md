@@ -5,9 +5,9 @@
 - **Version:** 1.0
 - **Supported scripts:** Latin, Cyrillic (Russian), and Georgian
 - **License:** GNU General Public License, version 2 only (GPL-2.0-only)
-- **Copyright:** Copyright (C) 2026 Yukii
+- **Copyright:** Copyright (C) 2026 Dimitri Svanadze
 
-> Maintainer: Yukii. The package has been tested by the maintainer on NVDA 2026.1. If you are building or redistributing a modified version, preserve applicable copyright notices and verify compatibility with the NVDA version you use.
+> Maintainer: Dimitri Svanadze. The package has been tested by the maintainer on NVDA 2026.1. If you are building or redistributing a modified version, preserve applicable copyright notices and verify compatibility with the NVDA version you use.
 
 ## Overview
 
@@ -97,7 +97,7 @@ The source code in this project is distributed under the GNU General Public Lice
 
 ## Support and contributions
 
-- **Maintainer:** Yukii
-- **Issue tracker:** [https://github.com/AfafayuYukii/Phonetic_Dictionary/issues](https://github.com/AfafayuYukii/Phonetic_Dictionary/issues)
+- **Maintainer:** Dimitri Svanadze
+- **Issue tracker:** [https://github.com/dimitrisvanadze/Phonetic_Dictionary/issues](https://github.com/dimitrisvanadze/Phonetic_Dictionary/issues)
 
 Bug reports should include the NVDA version, add-on version, steps to reproduce, expected behavior, and actual behavior. Do not include private or sensitive information in public reports.

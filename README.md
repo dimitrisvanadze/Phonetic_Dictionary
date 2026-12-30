@@ -98,7 +98,6 @@ The source code in this project is distributed under the GNU General Public Lice
 ## Support and contributions
 
 - **Maintainer:** Dimitri Svanadze
-- **Issue tracker:** [https://github.com/dimitrisvanadze/Phonetic_Dictionary/issues]
-(https://github.com/dimitrisvanadze/Phonetic_Dictionary/issues)
+- **Issue tracker:** [https://github.com/dimitrisvanadze/Phonetic_Dictionary/issues](https://github.com/dimitrisvanadze/Phonetic_Dictionary/issues)
 
 Bug reports should include the NVDA version, add-on version, steps to reproduce, expected behavior, and actual behavior. Do not include private or sensitive information in public reports.
